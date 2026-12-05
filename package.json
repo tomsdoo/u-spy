@@ -13,6 +13,11 @@
       "import": "./dist/index.iife.js",
       "require": "./dist/index.iife.js"
     },
+    "./free-container": {
+      "types": "./dist/free-container.d.ts",
+      "import": "./dist/free-container.mjs",
+      "require": "./dist/free-container.mjs"
+    },
     "./lib": {
       "types": "./dist/lib/index.d.ts",
       "import": "./dist/lib/index.mjs",

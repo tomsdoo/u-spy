@@ -35,4 +35,11 @@ export default defineConfig([
     format: ["esm"],
     outDir: "dist/lib",
   },
+  {
+    entry: ["src/free-container.ts"],
+    clean: false,
+    dts: false,
+    format: ["esm"],
+    outDir: "dist",
+  },
 ]);
