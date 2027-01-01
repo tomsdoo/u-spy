@@ -55,7 +55,7 @@
   },
   "homepage": "https://tomsdoo.github.io/u-spy/",
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@tsconfig/node24": "24.0.6",
     "@types/node": "26.6.12",
     "@vitest/browser": "5.1.2",
@@ -63,9 +63,9 @@
     "@vitest/coverage-v8": "5.1.2",
     "npm-run-all2": "9.1.0",
     "playwright": "1.66.1",
-    "tsc-alias": "1.9.12",
+    "tsc-alias": "1.9.13",
     "tsdown": "^0.23.0",
-    "tsx": "4.23.16",
+    "tsx": "4.23.18",
     "typescript": "7.1.2",
     "vitepress": "1.6.4",
     "vitest": "5.1.2"
